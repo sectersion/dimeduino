@@ -2933,6 +2933,18 @@
 		(uuid "c81ca1e3-49bf-49c9-8d8c-7ce62f70d0b1")
 	)
 	(junction
+		(at 71.12 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce86979d-7d5a-4cbc-b2fd-21559ad361bd")
+	)
+	(junction
+		(at 80.01 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e33124d6-3e2f-45e5-881d-9d0f2f0e2486")
+	)
+	(junction
 		(at 109.22 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2999,6 +3011,16 @@
 			(type default)
 		)
 		(uuid "0d7a16b7-6c60-47f2-933a-a6ed32b46515")
+	)
+	(wire
+		(pts
+			(xy 77.47 83.82) (xy 80.01 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f481189-75c8-44dd-8a9d-48823e30add8")
 	)
 	(wire
 		(pts
@@ -3092,7 +3114,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 86.36) (xy 87.63 86.36)
+			(xy 63.5 86.36) (xy 71.12 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3159,6 +3181,16 @@
 			(type default)
 		)
 		(uuid "57a334ba-0de6-4890-8364-6f957af80d27")
+	)
+	(wire
+		(pts
+			(xy 71.12 86.36) (xy 87.63 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f23c18-d6f1-41db-90ee-af1522a52e4e")
 	)
 	(wire
 		(pts
@@ -3352,6 +3384,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 81.28) (xy 77.47 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a208fcb2-c0ca-4c60-96aa-fae7d84feeab")
+	)
+	(wire
+		(pts
 			(xy 109.22 41.91) (xy 100.33 41.91)
 		)
 		(stroke
@@ -3449,6 +3491,16 @@
 			(type default)
 		)
 		(uuid "e381431d-7c58-48b5-bf8b-873e495a5d42")
+	)
+	(wire
+		(pts
+			(xy 77.47 81.28) (xy 77.47 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea124137-991a-4406-b50d-1def3252e20a")
 	)
 	(wire
 		(pts
@@ -3721,7 +3773,7 @@
 		(uuid "c135138f-31ec-45d5-a17e-df1f178fb521")
 	)
 	(label "SWIO"
-		(at 80.01 86.36 0)
+		(at 63.5 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4105,6 +4157,85 @@
 			(project "dimeduino"
 				(path "/56aed4c2-602b-4b5b-9aea-0ff40bb464ba"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 71.12 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26076527-eb7d-41b1-9d7b-08abbe57380f")
+		(property "Reference" "R7"
+			(at 74.295 82.677 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 74.295 84.455 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47e5f9ee-ed15-4211-96ae-1a77964e38ac")
+		)
+		(pin "1"
+			(uuid "0223a348-653c-427d-bd0e-1550ae2800b5")
+		)
+		(instances
+			(project "dimeduino"
+				(path "/56aed4c2-602b-4b5b-9aea-0ff40bb464ba"
+					(reference "R7")
 					(unit 1)
 				)
 			)
