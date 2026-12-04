@@ -22,15 +22,15 @@ It's a small, simple development board capable of a lot. It has 16 GPIO pins, a 
 
 ### Front of board
 
-
+<img width="781" height="691" alt="image" src="https://github.com/user-attachments/assets/dead21e8-5d9a-4898-b9ee-1a713d6daf2f" />
 
 ### Back of board
 
-
+<img width="771" height="456" alt="image" src="https://github.com/user-attachments/assets/2b909d88-9bf0-48be-8330-a246ade19f57" />
 
 ### Schematic
 
-
+<img width="1194" height="846" alt="image" src="https://github.com/user-attachments/assets/79714f52-d516-4b5a-b303-b522e4e45f69" />
 
 ## Building it yourself
 
